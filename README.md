@@ -4,7 +4,7 @@ A Clojure library designed to ... well, that part is up to you.
 
 ## Usage
 
-FIXME
+Exercícios de Clojure: análise de compras de cartão, com validação de dados, testes automatizados e Datomic.
 
 ## License
 
